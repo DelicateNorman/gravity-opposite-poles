@@ -1,0 +1,9 @@
+fixed-height derivative numerator, descending powers
+[-6, -21*m - 8, -5*m*(3*m - 2), 2*m*(15*m**2 + 45*m + 16), 2*m**2*(30*m**2 + 65*m + 29), m**2*(m + 1)**2*(39*m - 8), 3*m**3*(m + 1)**2*(3*m - 2)]
+positive numerator terms 43
+positive numerator terms 39
+denominator (-d + p)**5*(d + p)**5
+positive numerator terms 306
+positive numerator terms 259
+denominator 9*p**2*(d**6 + 10*d**4*p**2 - 5*d**4 + 5*d**2*p**4 - 10*d**2*p**2 - p**4)**3
+both denominators have expected signs

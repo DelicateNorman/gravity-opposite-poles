@@ -1,0 +1,9 @@
+A 0 9 1 2368
+A 1 9 2 4736
+A 2 6 1 393
+minusF 0 18 18 73519104
+minusF 1 21 6 382922496
+minusF 2 21 18 673856064
+minusF 3 21 18 742238556
+minusF 4 18 6 272455884
+accepted exact tables and rejected four mutations

@@ -1,0 +1,9 @@
+# Opposite-pole gravity, independent check of Section 5
+
+The chord bounds both outer pieces from above and the central piece from below by the ordered-slope criterion for concavity. Therefore the relaxed derivative is the positive part of Q on the outer piece and the negative part on the inner piece, in each case times the slope coordinate. No moving-endpoint correction enters the next derivative because these first derivatives meet at zero. For interior slopes the radius is uniformly positive locally. Analyticity and strict negativity of Q at zero suffice to remove the zero set.
+
+Direct differentiation of the radial integrand gives (7) with the intercept a+s/2 and the far contribution r(T_z−2λ). The boundary term at y has the required nonpositive sign even when the last component is truncated by y. The remaining integrand has the extra term −2zuQ. For z ≤ 1/4 the upper bound 128/27 for the far derivative is smaller than 2λ throughout the allowed interval. For larger z the denominator comparison gives T_z < 2K and 2z/u ≥ 2. This verifies strict negativity on every outer active component. Endpoint slopes follow by bounded convergence of the values without differentiating at zero radius.
+
+The horizontal comparison uses the sign on the two belt intervals and the vanishing integral, followed by strict concavity in squared radius. Equality requires both a ≥ c and a ≤ c. Strict negative curvature of the relaxed integral at zero slope then excludes equality even for limiting chords with an endpoint radius zero.
+
+The script tilt.py differentiates the original radial integrand and simplifies the identity directly. It also checks the integrated derivatives for 252 choices of parameters including slopes within one percent of the limiting values. Numerical root isolation by a mesh and quadrature serve as diagnostics only. The sign proof uses the analytic identities above.
